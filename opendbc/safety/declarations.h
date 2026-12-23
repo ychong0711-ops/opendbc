@@ -376,6 +376,8 @@ typedef struct {
 
   bool nissan_alt_eps;
 
+  bool psa_eps_cam_bus;
+
   bool subaru_gen2;
   bool subaru_pg_reversed_driver_torque;
 
